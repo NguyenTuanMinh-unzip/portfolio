@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/REPO/static/css/main.158c8481.css",
+    "main.js": "/REPO/static/js/main.12db5e6a.js",
+    "index.html": "/REPO/index.html",
+    "main.158c8481.css.map": "/REPO/static/css/main.158c8481.css.map",
+    "main.12db5e6a.js.map": "/REPO/static/js/main.12db5e6a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.158c8481.css",
+    "static/js/main.12db5e6a.js"
+  ]
+}
